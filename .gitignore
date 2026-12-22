@@ -1,0 +1,5 @@
+tools/host/bit_preview
+tools/host/bit_test
+*.o
+*.ppm
+build/
