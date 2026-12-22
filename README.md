@@ -41,7 +41,7 @@ Orari e durate sono in `GorillaBIT/src/config.h`.
 ### Mettere anche Ambient ASCII
 
 1. Nel progetto Ambient ASCII (repository a parte, versione 1.6 o successiva) apri `AmbientASCII.ino` con lo **stesso Partition Scheme**.
-2. Sketch → **Esporta file binario compilato**: si crea `AmbientASCII.ino.bin` nella cartella `build`.
+2. Sketch → **Esporta sketch compilato**: si crea `AmbientASCII.ino.bin` in una sottocartella di `build`. Non usare i file con bootloader, partitions o merged nel nome.
 3. Su Gorilla BIT tieni il dito fermo sullo schermo, apri la pagina e carica quel file in "Secondo firmware".
 
 Un caricamento via USB scrive sempre la prima metà della memoria e la rende predefinita: se carichi Ambient ASCII via USB, sostituisce Gorilla BIT.
